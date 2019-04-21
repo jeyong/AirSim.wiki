@@ -2,7 +2,10 @@
  * demo_map에서 위치
    * drone : (0, 0, 250)
    * smoke : (9000, 15000, 0)
-
+## Unreal Editor 설정
+ * Edit > Editor Preferences > Performance
+   * 포커스 안받은 경우에도 동작하도록
+ * 
 ## geopoint
 AirSimSetting.hpp
  * origin_geopoint.initialize(origin)
