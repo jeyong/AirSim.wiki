@@ -1,0 +1,16 @@
+AirSimSetting.hpp
+ * origin_geopoint.initialize(origin)
+
+PawnSimApi.cpp
+ * home_geo_point_ 
+   home_geo_point_ = msr::airlib::EarthUtils::nedToGeodetic(UnityUtilities::Convert_to_Vector3r(initial_state_.start_location), AirSimSettings::singleton().origin_geopoint);
+
+SimModeBase.cpp
+ * home_geopoint
+
+SimModeBase.cpp
+ * home_geopoint
+   const auto& ned_transform = getGlobalNedTransform();
+   const auto& pawn_ned_pos = ned_transform.toLocalNed(vehicle_pawn->GetActorLocation());
+   const auto& home_geopoint= msr::airlib::EarthUtils::nedToGeodetic(pawn_ned_pos, getSettings().origin_geopoint);
+
