@@ -1,3 +1,9 @@
+## 위치
+ * demo_map에서 위치
+   * drone : (0, 0, 250)
+   * smoke : (9000, 15000, 0)
+
+## geopoint
 AirSimSetting.hpp
  * origin_geopoint.initialize(origin)
 
