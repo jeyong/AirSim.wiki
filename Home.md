@@ -2,7 +2,7 @@
  * demo_map에서 위치
    * drone : (0, 0, 250)
    * smoke : (9000, 15000, 0)
-   * 위도 : 37.5656633 경도 : 126.9783961
+   * lat 위도 : 37.5656633 lon 경도 : 126.9783961
  * 좌표 변환
    *  GeodeticConverter
      * void geodetic2Ecef()
