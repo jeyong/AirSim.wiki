@@ -6,11 +6,23 @@
  * 좌표 변환
    *  GeodeticConverter
      * void geodetic2Ecef()
-
+## settings.json
+```json
+{
+  "SeeDocsAt": "https://github.com/Microsoft/AirSim/blob/master/docs/settings.md",
+  "SettingsVersion": 1.2,
+  "SimMode": "Multirotor",
+  "OriginGeopoint": {
+    "Latitude": 37.5656633,
+    "Longitude": 126.9783961,
+    "Altitude": 250
+  }
+}
+```
 ## Unreal Editor 설정
  * Edit > Editor Preferences > Performance
    * 포커스 안받은 경우에도 동작하도록
- * 
+
 ## geopoint
 AirSimSetting.hpp
  * origin_geopoint.initialize(origin)
